@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Prediksi Sampah</string>
+    <string name="cd_waste_icon">Ikon Prediksi Sampah</string>
+    <string name="cd_house_icon">Ikon Rumah</string>
+    <string name="cd_scale_icon">Ikon Skala</string>
+    <string name="cd_info_icon">Ikon Informasi</string>
+</resources>

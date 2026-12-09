@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shadow under bin -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M34,84h40a4,4 0 0,0 4,-4v-2h-48v2a4,4 0 0,0 4,4z" />
+
+    <!-- Trash bin main body - Vibrant Cyan/Teal -->
+    <path
+        android:fillColor="#00B0FF"
+        android:pathData="M38,48l3,30c0.3,2.2 2.1,3.8 4.3,3.8h17.4c2.2,0 4,-1.6 4.3,-3.8l3-30H38z" />
+
+    <!-- Trash bin lid - Darker Teal/Navy -->
+    <path
+        android:fillColor="#0081CB"
+        android:pathData="M34,42h40v5h-40z" />
+    <!-- Bin handle - Orange -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M47,37h14v4h-14z" />
+
+    <!-- Recycling Symbol on Bin - Bright Yellow -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M54,53l3.5,6h-7z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M48,64l6,-3.5v7z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M60,64v-7l6,3.5z" />
+
+    <!-- Eco Leaf coming out of top - Vibrant Lime/Green -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,26C45,26 40,33 42,40C48,40 54,36 56,30C58,36 64,40 70,40C72,33 67,26 54,26Z" />
+    <path
+        android:fillColor="#76FF03"
+        android:pathData="M54,26C48,29 44,34 45,40C49,39 53,35 54,30Z" />
+
+    <!-- Colorful sparkles -->
+    <path
+        android:fillColor="#FFCA28"
+        android:pathData="M32,32l1.5,3.5l3.5,1.5l-3.5,1.5l-1.5,3.5l-1.5,-3.5l-3.5,-1.5l3.5,-1.5z" />
+    <path
+        android:fillColor="#69F0AE"
+        android:pathData="M76,36l1,2.5l2.5,1l-2.5,1l-1,2.5l-1,-2.5l-2.5,-1l2.5,-1z" />
+</vector>

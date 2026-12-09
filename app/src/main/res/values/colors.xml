@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Latar gradasi hijau -> putih -->
+    <color name="bg_top">#FF0D3325</color>
+    <color name="bg_mid">#FF1E5631</color>
+    <color name="bg_bottom">#FFE8F5E9</color>
+
+    <!-- Komponen transparan ("kaca"): hijau gelap tipis agar teks tetap memiliki kontras tinggi -->
+    <color name="glass_fill">#D90F382C</color>
+    <color name="glass_button">#FF2E7D32</color>
+    <color name="glass_stroke">#4081C784</color>
+    <color name="glass_stroke_strong">#80A5D6A7</color>
+    <color name="glass_ripple">#4069F0AE</color>
+    <color name="glass_divider">#3381C784</color>
+
+    <!-- Teks: putih & mint terang -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#E0C8E6C9</color>
+    <color name="text_accent">#FF69F0AE</color>
+
+    <!-- Accent colors berwarna-warni -->
+    <color name="color_coral">#FF7043</color>
+    <color name="color_yellow">#FFCA28</color>
+    <color name="color_blue">#29B6F6</color>
+    <color name="color_emerald">#00E676</color>
+</resources>
